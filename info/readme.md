@@ -11,5 +11,9 @@
 Ilya Vladimirovich
 
 как устанавливать приложение:
+
 https://github.com/ilmifgit/Calcul/blob/mainMenu/info/install.md
+
 инфа о мерже:
+
+https://github.com/ilmifgit/Calcul/blob/mainMenu/info/changelog.md
